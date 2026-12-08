@@ -13,7 +13,7 @@ RUN npm run build \
  && npm prune --omit=dev
 
 # ---------- Estágio 2: runtime (Alpine puro + binário do Node, sem npm/yarn) ----------
-FROM alpine:3.24 AS runtime
+FROM alpine:3.25 AS runtime
 
 ENV NODE_ENV=production \
     PORT=3000
